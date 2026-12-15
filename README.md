@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:f00010&height=220&section=header&text=Akhil%20Ashokan&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20React%2C%20TypeScript%2C%20Next.js%2C%20Node.js%20%26%20AI&descAlignY=58&descSize=18" alt="Akhil Ashokan — Software Developer" />
+<img src="assets/profile-header.svg" alt="Akhil Ashokan — Software Developer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2600&pause=900&color=F00010&center=true&vCenter=true&width=760&lines=Building+beautiful+web+experiences;React+%7C+TypeScript+%7C+Next.js+%7C+Node.js;Exploring+AI-powered+products" alt="Building beautiful web experiences with React, TypeScript, Next.js, Node.js and AI" />
 
@@ -60,7 +60,5 @@ I'm **Akhil Ashokan** (`@scarioEva`), a **Software Developer** with **5+ years o
 ### ✨ Thanks for visiting my profile ✨
 
 **Akhil Ashokan · Software Developer · [ashokakhil.com](https://ashokakhil.com)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f00010,100:000000&height=110&section=footer" alt="" />
 
 </div>
