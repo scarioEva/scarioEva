@@ -1,22 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:f00010&height=220&section=header&text=Akhil%20Ashok&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20React%2C%20TypeScript%2C%20Next.js%2C%20Node.js%20%26%20AI&descAlignY=58&descSize=18" alt="Akhil Ashok — Software Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:f00010&height=220&section=header&text=Akhil%20Ashokan&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20React%2C%20TypeScript%2C%20Next.js%2C%20Node.js%20%26%20AI&descAlignY=58&descSize=18" alt="Akhil Ashokan — Software Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2600&pause=900&color=F00010&center=true&vCenter=true&width=760&lines=Building+beautiful+web+experiences;React+%7C+TypeScript+%7C+Next.js+%7C+Node.js;Exploring+AI-powered+products" alt="Building beautiful web experiences with React, TypeScript, Next.js, Node.js and AI" />
 
 <br />
 
-<a href="https://ashokakhil.com"><img src="https://img.shields.io/badge/🌐_Portfolio-ashokakhil.com-f00010?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Akhil Ashok portfolio" /></a>
+<a href="https://ashokakhil.com"><img src="https://img.shields.io/badge/🌐_Portfolio-ashokakhil.com-f00010?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Akhil Ashokan portfolio" /></a>
 <a href="https://www.linkedin.com/in/scario-eva"><img src="https://img.shields.io/badge/LinkedIn-Akhil_Ashokan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Akhil Ashokan on LinkedIn" /></a>
-<a href="https://stackoverflow.com/users/19985907/scario-eva"><img src="https://img.shields.io/badge/Stack_Overflow-scario--eva-F48024?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Akhil Ashok on Stack Overflow" /></a>
+<a href="https://stackoverflow.com/users/19985907/scario-eva"><img src="https://img.shields.io/badge/Stack_Overflow-scario--eva-F48024?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Akhil Ashokan on Stack Overflow" /></a>
 
 </div>
 
-# 👋 Hi, I'm Akhil Ashok
+# 👋 Hi, I'm Akhil Ashokan
 
-I'm **Akhil Ashok** (`@scarioEva`), a **Software Developer** with **5+ years of experience** building responsive, user-focused web applications and dashboards.
-
-My portfolio and LinkedIn use the name **Akhil Ashokan**.
+I'm **Akhil Ashokan** (`@scarioEva`), a **Software Developer** with **5+ years of experience** building responsive, user-focused web applications and dashboards.
 
 - 🌐 **Portfolio:** [ashokakhil.com](https://ashokakhil.com)
 - 💼 **LinkedIn:** [linkedin.com/in/scario-eva](https://www.linkedin.com/in/scario-eva)
@@ -46,12 +44,12 @@ My portfolio and LinkedIn use the name **Akhil Ashokan**.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=scarioEva&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=f00010&icon_color=f00010&text_color=ffffff" alt="Akhil Ashok GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=scarioEva&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=f00010&text_color=ffffff" alt="Akhil Ashok most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=scarioEva&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=f00010&icon_color=f00010&text_color=ffffff" alt="Akhil Ashokan GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=scarioEva&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=f00010&text_color=ffffff" alt="Akhil Ashokan most used languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=scarioEva&theme=dark&hide_border=true&background=0D1117&ring=F00010&fire=F00010&currStreakLabel=F00010" alt="Akhil Ashok GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=scarioEva&theme=dark&hide_border=true&background=0D1117&ring=F00010&fire=F00010&currStreakLabel=F00010" alt="Akhil Ashokan GitHub streak" />
 
 </div>
 
@@ -61,7 +59,7 @@ My portfolio and LinkedIn use the name **Akhil Ashokan**.
 
 ### ✨ Thanks for visiting my profile ✨
 
-**Akhil Ashok · Software Developer · [ashokakhil.com](https://ashokakhil.com)**
+**Akhil Ashokan · Software Developer · [ashokakhil.com](https://ashokakhil.com)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f00010,100:000000&height=110&section=footer" alt="" />
 
