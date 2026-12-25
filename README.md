@@ -34,11 +34,11 @@ I'm **Akhil Ashokan** (`@scarioEva`), a **Software Developer** with **5+ years o
 
 ## 🔭 Featured Work
 
-- 🌐 **[Portfolio Website](https://ashokakhil.com)** — My red-on-black developer portfolio with a Supabase-backed admin dashboard, dynamic SEO and project showcase.
-- 🍽️ **[Live Food Image Calorie Estimation](https://github.com/scarioEva/calorie_estimation_mobile_app)** — Flutter app using a Flask API and MobileNetV2 to estimate meal calories from a photo, achieving **72.59% test accuracy**.
-- ✈️ **[Travel Agency Platform](https://github.com/scarioEva/travel-agency-web-app)** — React travel experience for flight search, booking, destination guides, weather and currency-aware prices.
-- 🔐 **[Container File Encryption and Retrieval](https://github.com/scarioEva/container_file_encryption_retrieval)** — Java system that encrypts file chunks with AES and distributes them across Docker containers.
-- 🎓 **[Find My Tutor](https://github.com/scarioEva/find_my_tutor_app)** — Android app helping Nottingham Trent University students find tutors, check availability and book appointments.
+- 🌐 **[Portfolio Website](https://ashokakhil.com)** - My red-on-black developer portfolio with a Supabase-backed admin dashboard, dynamic SEO and project showcase.
+- 🍽️ **[Live Food Image Calorie Estimation](https://github.com/scarioEva/calorie_estimation_mobile_app)** - Flutter app using a Flask API and MobileNetV2 to estimate meal calories from a photo, achieving **72.59% test accuracy**.
+- ✈️ **[Travel Agency Platform](https://github.com/scarioEva/travel-agency-web-app)** - React travel experience for flight search, booking, destination guides, weather and currency-aware prices.
+- 🔐 **[Container File Encryption and Retrieval](https://github.com/scarioEva/container_file_encryption_retrieval)** - Java system that encrypts file chunks with AES and distributes them across Docker containers.
+- 🎓 **[Find My Tutor](https://github.com/scarioEva/find_my_tutor_app)** - Android app helping Nottingham Trent University students find tutors, check availability and book appointments.
 
 ## 📊 GitHub Stats
 
